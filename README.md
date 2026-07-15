@@ -1,6 +1,6 @@
 # Claude Code Wallpapers
 
-Wallpapers for [Claude Code](https://claude.com/claude-code) fans, made by [Mert Karadayi](https://imertkaradayi.com) ([@imertkaradayi](https://x.com/imertkaradayi)).
+Wallpapers for [Claude Code](https://claude.com/claude-code) fans, made by [@imertkaradayi](https://x.com/imertkaradayi).
 
 ## Clawd Horizon
 
